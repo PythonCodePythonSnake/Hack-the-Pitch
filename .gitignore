@@ -1,0 +1,22 @@
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Datasets & Model Checkpoints
+data/
+datasets/
+cifar-10-batches-py/
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.onnx
+*.zip
+*.tar.gz
